@@ -5,7 +5,7 @@ A **browser-based, AI-enhanced Cesium.js Digital Twin IDE** with real-time code 
 
 ## Overview
 
-OPENQQUANTIFY Digital Twin IDE is a full-stack web application that enables developers and engineers to:
+This Digital Twin IDE is a full-stack web application that enables developers and engineers to:
 
 - **Create and edit digital twin simulations** using CesiumJS with an intuitive, modern IDE interface
 - **Write JavaScript code** for 3D scene management, entity creation, sensor simulation, and physics-aware animation
